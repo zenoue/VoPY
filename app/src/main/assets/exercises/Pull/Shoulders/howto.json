@@ -1,0 +1,89 @@
+[
+    {
+        "gif_file": "Barbell Front Raise.gif",
+        "source_url": "https://burnfit.io/en/library/barbell-front-raise/",
+        "instructions": [
+            "How To Perform Barbell Front Raise",
+            "Slowly raise the barbell in front of you with your arms straight. At this time, lift the muscles of the front of the shoulder as if they were contracting.",
+            "Slowly lower the raised arm while feeling the tension of the front of the shoulder."
+        ]
+    },
+    {
+        "gif_file": "Bentover Dumbbell Lateral Raise.gif",
+        "source_url": "https://burnfit.io/en/library/bentover-dumbbell-lateral-raise/",
+        "instructions": [
+            "Spread your feet shoulder-width apart and lower your upper body while your back is straight.",
+            "With your elbows slightly bent, lift your hands with dumbbells up to the shoulder.",
+            "Slowly lower your arm while feeling the muscle tension of your back shoulder."
+        ]
+    },
+    {
+        "gif_file": "Cable Internal Rotation.gif",
+        "source_url": "https://burnfit.io/en/library/cable-internal-rotation/",
+        "instructions": [
+            "Stand side by side with the cable machine and adjust the height of the machine at your waist level.",
+            "Hold the cable with an inside hand.",
+            "With your elbows firmly fixed to your waist, pull the cable in a semicircle toward your navel.",
+            "At this time, keep the forearm parallel to the floor.",
+            "Slowly return to the starting position while feeling the tension in your shoulders."
+        ]
+    },
+    {
+        "gif_file": "Cable Lateral Raise.gif",
+        "source_url": "https://burnfit.io/en/library/cable-lateral-raise/",
+        "instructions": [
+            "With the cable fixed at the bottom of the machine, stand in the middle of the machine.",
+            "Hold the handle of cables and make an X shape with both your arm.",
+            "With your chest open and fix the upper body straight, pull the cable to raise your elbows up to shoulder level.",
+            "At this time, fix your shoulder to minimize the effects on the trapezius muscle.",
+            "Slowly lower the cable to the level of your pelvis."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Front Raise.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-front-raise/",
+        "instructions": [
+            "Stand with your feet shoulder-width apart and hold dumbbells in both hands.",
+            "Lift one arm forward while maintaining upper body straight.",
+            "Lower the raised arm and back to the position in step 2.",
+            "Perform the same exercise with another arm."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Lateral Raise.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-lateral-raise/",
+        "instructions": [
+            "Stand your feet shoulder-width apart and your elbows are slightly relaxed with holding dumbbells in both hands.",
+            "Raise your arms with the thought of raising your elbows while feeling the tension on your lateral shoulders.",
+            "Slowly lower your arms and elbows to back to the starting position."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Shrug.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-shrug/",
+        "instructions": [
+            "Stand up straight with a dumbbell in each hand. Your palms should be facing your torso, with your arms extended to your sides.",
+            "Raise the dumbbells by lifting your shoulders as high as possible, exhaling as you do so. Hold the contraction at the top for a second.",
+            "Bring the dumbbells back to the starting position."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Upright Row.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-upright-row/",
+        "instructions": [
+            "Hold dumbbells with your both hands slightly narrower than the shoulder-width and place them slightly on your thighs.",
+            "Raise the dumbbells while spreading your elbows to the sides.",
+            "While maintaining tension on the shoulders, slowly lower it and return to the position in step 1."
+        ]
+    },
+    {
+        "gif_file": "Reverse Pec Deck Fly Machine.gif",
+        "source_url": "https://burnfit.io/en/library/reverse-pec-deck-fly-machine/",
+        "instructions": [
+            "Sit face to face with the machine, and lean your chest against the pad.",
+            "With your elbows bent naturally, hold the handles with both hands. Make sure that your shoulders, elbows, and hands are level.",
+            "Push your elbow back as much as possible feeling the stimulation of the rear triangular muscle.",
+            "Return to the starting position, restraining the elbow from moving."
+        ]
+    }
+]

@@ -1,0 +1,89 @@
+[
+    {
+        "gif_file": "Barbell Bicep Curl.gif",
+        "source_url": "https://burnfit.io/en/library/barbell-bicep-curl/",
+        "instructions": [
+            "Đứng hai chân rộng bằng vai, cầm tạ đòn rộng hơn vai một chút.",
+            "Giữ cố định khuỷu tay, cuốn tạ lên.",
+            "Từ từ hạ tạ xuống, giữ nguyên vị trí khuỷu tay."
+        ]
+    },
+    {
+        "gif_file": "Barbell Wrist Curl.gif",
+        "source_url": "https://burnfit.io/en/library/barbell-wrist-curl/",
+        "instructions": [
+            "Tì cánh tay lên ghế, cầm tạ đòn với lòng bàn tay ngửa.",
+            "Thả lỏng ngón tay, hơi gập cổ tay xuống.",
+            "Cuốn ngón tay và cổ tay lên cao nhất có thể."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Bicep Curl.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-bicep-curl/",
+        "instructions": [
+            "Đứng hai chân rộng bằng vai, hai tay cầm tạ đơn.",
+            "Hạ vai, ép sát khuỷu tay vào người.",
+            "Dùng cơ bắp tay trước (con chuột) để cuốn tạ lên.",
+            "Giữ cố định khuỷu tay không để xê dịch.",
+            "Từ từ hạ tạ về vị trí ban đầu."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Hammer Curl.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-hammer-curl/",
+        "instructions": [
+            "Cầm tạ đơn, lòng bàn tay hướng vào nhau.",
+            "Cố định khuỷu tay, nâng tạ lên cao nhất có thể.",
+            "Từ từ hạ tạ xuống vị trí ban đầu."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Kickback.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-kickback/",
+        "instructions": [
+            "Giữ bắp tay (phần trên khuỷu tay) song song với mặt sàn.",
+            "Cố định khuỷu tay, nâng tạ hướng về phía vai.",
+            "Siết cơ tay sau một nhịp, rồi hạ tạ về vị trí cũ."
+        ]
+    },
+    {
+        "gif_file": "Dumbbell Preacher Curl.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-preacher-curl/",
+        "instructions": [
+            "Cầm tạ đơn, tì ngực và cánh tay lên đệm ghế dốc.",
+            "Cố định thân trên và khuỷu tay, siết cơ tay trước cuốn tạ lên.",
+            "Cuốn tạ đến khi cẳng tay vuông góc với mặt đất.",
+            "Từ từ hạ tạ xuống, dừng lại ngay trước khi tay duỗi thẳng hoàn toàn."
+        ]
+    },
+    {
+        "gif_file": "Reverse Barbell Curl.gif",
+        "source_url": "https://burnfit.io/en/library/reverse-barbell-curl/",
+        "instructions": [
+            "Đứng chân rộng bằng vai, cầm tạ đòn với mu bàn tay hướng lên (lòng bàn tay úp).",
+            "Cố định khuỷu tay, cuốn tạ lên, ưỡn ngực để không bị so vai.",
+            "Từ từ hạ tạ xuống, giữ căng cơ bắp tay."
+        ]
+    },
+    {
+        "gif_file": "Reverse Dumbbell Wrist Curl.gif",
+        "source_url": "https://burnfit.io/en/library/reverse-dumbbell-wrist-curl/",
+        "instructions": [
+            "Ngồi trên ghế.",
+            "Cầm tạ đơn, mu bàn tay hướng lên trời.",
+            "Đặt cẳng tay lên đùi.",
+            "Gập cổ tay hạ tạ xuống hướng về mặt sàn.",
+            "Nâng tạ (ngửa cổ tay) lên cao nhất có thể."
+        ]
+    },
+    {
+        "gif_file": "WRIST_ROLLER.gif",
+        "source_url": "https://burnfit.io/en/library/wrist-roller/",
+        "instructions": [
+            "Hai tay cầm thanh cuộn, mu bàn tay hướng lên, duỗi thẳng tay về phía trước.",
+            "Giữ thẳng tay, dùng một tay xoay mạnh tay cầm.",
+            "Luân phiên hai tay để xoay cuộn thanh.",
+            "Khi cuộn hết dây, xoay tay cầm ngược lại để nhả dây."
+        ]
+    }
+]

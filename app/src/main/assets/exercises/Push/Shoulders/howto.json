@@ -1,0 +1,30 @@
+[
+    {
+        "gif_file": "Dumbbell Shoulder Press.gif",
+        "source_url": "https://burnfit.io/en/library/dumbbell-shoulder-press/",
+        "instructions": [
+            "Đứng hai chân hẹp hơn vai một chút, hai tay cầm tạ đơn ngang tầm đầu.",
+            "Đẩy tạ lên trên đồng thời ghì vai xuống.",
+            "Từ từ hạ tay về vị trí cũ, chú ý không hạ khuỷu tay quá thấp."
+        ]
+    },
+    {
+        "gif_file": "Landmine Press.gif",
+        "source_url": "https://burnfit.io/en/library/landmine-press/",
+        "instructions": [
+            "Cố định một đầu thanh tạ đòn xuống sàn.",
+            "Đứng hai chân rộng bằng vai, hai tay cầm đầu tạ còn lại.",
+            "Đẩy thẳng tạ lên trên, chú ý không gập cổ tay.",
+            "Từ từ hạ tạ xuống về vị trí ban đầu."
+        ]
+    },
+    {
+        "gif_file": "Shoulder Press Machine.gif",
+        "source_url": "https://burnfit.io/en/library/shoulder-press-machine/",
+        "instructions": [
+            "Ngồi vào máy, cầm tay cầm sao cho khuỷu tay tạo góc 90 độ.",
+            "Dùng lực cơ vai đẩy tay cầm lên trên.",
+            "Từ từ hạ tay xuống ngang tầm tai."
+        ]
+    }
+]
