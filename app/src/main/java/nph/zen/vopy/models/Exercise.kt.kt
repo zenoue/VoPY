@@ -6,5 +6,6 @@ data class Exercise(
     val name: String, 
     val assetPath: String, 
     val category: String,
-    val muscleGroup: String
+    val muscleGroup: String,
+    val instructions: List<String> = emptyList()
 )

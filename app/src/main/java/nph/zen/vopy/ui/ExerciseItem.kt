@@ -21,7 +21,6 @@ import nph.zen.vopy.models.Exercise
 
 @Composable
 fun ExerciseItem(
-    // Khai báo rõ 3 tham số để ExerciseGrid có thể truyền vào đúng cách
     exercise: Exercise,
     imageLoader: ImageLoader,
     onClick: () -> Unit
@@ -32,7 +31,8 @@ fun ExerciseItem(
         modifier = Modifier
             .padding(8.dp)
             .fillMaxWidth()
-            // Áp dụng sự kiện onClick vào Modifier.clickable để khi bấm vào sẽ báo ra ngoài
+            // Đưa clip lên bọc cả Column để khi bấm vào, hiệu ứng gợn sóng (ripple) cũng bo tròn theo
+            .clip(RoundedCornerShape(12.dp))
             .clickable { onClick() },
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
@@ -42,20 +42,25 @@ fun ExerciseItem(
                     .data(exercise.assetPath)
                     .crossfade(true)
                     .build(),
-                // Sử dụng imageLoader được truyền từ ngoài vào để tối ưu bộ nhớ
                 imageLoader = imageLoader
             ),
             contentDescription = exercise.name,
             modifier = Modifier
+                .fillMaxWidth()
                 .aspectRatio(1f)
-                .clip(RoundedCornerShape(12.dp))
-                .padding(bottom = 8.dp),
+                .clip(RoundedCornerShape(12.dp)), // Đã xóa padding ở đây để trả lại phần bo tròn dưới
             contentScale = ContentScale.Crop
         )
+
+        // Sử dụng Spacer để đẩy chữ xuống thay vì padding, giúp không phạm vào góc bo của ảnh
+        Spacer(modifier = Modifier.height(8.dp))
+
         Text(
             text = exercise.name,
             style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center
         )
+
+        Spacer(modifier = Modifier.height(8.dp)) // Khoảng cách nhỏ dưới đáy
     }
 }

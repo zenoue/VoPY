@@ -110,7 +110,7 @@ fun MainScreen() {
 
     // Hiển thị khung ảnh phóng to
     zoomedExercise?.let { exercise ->
-        ZoomedGifDialog(
+        ExerciseDetailDialog(
             exercise = exercise,
             imageLoader = imageLoader,
             onDismiss = { zoomedExercise = null }
